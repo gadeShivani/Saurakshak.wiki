@@ -6,7 +6,7 @@ Saurakshak is a clothing line made for people in India specifically to address s
 
 [Research Presentation](https://docs.google.com/presentation/d/1TGGZhsIu8yNMj5aHlUE2nisuPq1FhzLV_j64oL6uKQk/edit?usp=sharing)
 
-![Prototype]Prototype(https://github.com/chrisz24/Saurakshak/blob/master/Images/IMG_0053.jpg)
+![Prototype](https://github.com/chrisz24/Saurakshak/blob/master/Images/IMG_0053.jpg)
 
 [Persona Template]( https://drive.google.com/open?id=1wL6PVsIGHa2qDF2302wQoOOsR-Ie7pf7)
 
