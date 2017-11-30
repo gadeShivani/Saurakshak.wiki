@@ -6,9 +6,10 @@ Saurakshak is a clothing line made specifically to focus on Women in India and a
 
 [Research Presentation](https://docs.google.com/presentation/d/1TGGZhsIu8yNMj5aHlUE2nisuPq1FhzLV_j64oL6uKQk/edit?usp=sharing)
 
-Prototype
-
 [Video Pitch](https://drive.google.com/open?id=1xiUvrSte3LS1l46dn24-WBpeWxC_8z2z)
+
+
+Prototype
 
 ![Prototype](https://github.com/chrisz24/Saurakshak/blob/master/Images/IMG_0053.jpg)
 
