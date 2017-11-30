@@ -2,7 +2,7 @@ Questions
 
 [Home](https://github.com/chrisz24/Saurakshak/wiki)
 
-! [Image of interview with Aishwarya](https://github.com/chrisz24/Saurakshak/blob/master/Images/IMG_0059.jpg)
+![Image of interview with Aishwarya](https://github.com/chrisz24/Saurakshak/blob/master/Images/IMG_0059.jpg)
 
 What do you consider the number one threat to safety to women in India?
 
