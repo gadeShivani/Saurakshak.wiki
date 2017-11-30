@@ -16,7 +16,7 @@ In what situations would you find this useful and is it fashionable and unique f
 
 Image of Slack Chat with Aditi
 
-
+![Interview with Aditi](https://github.com/chrisz24/Saurakshak/blob/master/Images/AditiMarkaleInterview.PNG)
 
 
 
